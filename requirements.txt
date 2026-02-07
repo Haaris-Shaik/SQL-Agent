@@ -1,0 +1,7 @@
+streamlit
+langchain
+pathlib
+sqlalchemy
+langchain-groq
+langchain-community
+# sqlite3
